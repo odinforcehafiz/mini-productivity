@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="author" content="Mini Productivity">
+  <meta name="version" content="1.0.0">
+  <title>Mini Productivity | Pomodoro + Görev Listesi</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>Mini Productivity</h1>
+    <div class="controls"></div>
+  </header>
+
+  <main class="container">
+    <section class="panel timer-panel" aria-labelledby="pomodoro-heading">
+      <h2 id="pomodoro-heading">Pomodoro Zamanlayıcı</h2>
+      <p class="section-lead">Odaklı çalışma ve molalar için ayarlanabilir Pomodoro zamanlayıcısı; görevlerinle birlikte
+        ilerleyişini takip et.</p>
+      <div class="timer-display" role="timer" aria-live="polite">
+        <div class="big-time" id="time">25:00</div>
+        <div class="timer-label" id="timerLabel">Çalışma</div>
+      </div>
+
+      <div class="timer-controls">
+        <div class="durations">
+          <label>Çalışma <input id="workInput" type="number" inputmode="numeric" min="1" max="120" value="25">
+            dk</label>
+          <label>Kısa mola <input id="shortInput" type="number" inputmode="numeric" min="1" max="30" value="5">
+            dk</label>
+          <label>Uzun mola <input id="longInput" type="number" inputmode="numeric" min="1" max="60" value="15">
+            dk</label>
+        </div>
+        <div class="controls-row">
+          <button id="startBtn" class="btn primary">Başlat</button>
+          <button id="pauseBtn" class="btn">Duraklat</button>
+          <button id="resetBtn" class="btn">Sıfırla</button>
+        </div>
+      </div>
+
+      <div class="progress-row">
+        <div class="cycles">Döngü: <span id="cycleCount">0</span></div>
+        <label class="auto-start-toggle"><input id="autoStart" type="checkbox" checked> Otomatik başlat</label>
+      </div>
+
+      <div class="helper-panel" aria-label="Kısayollar ve ipuçları">
+        <div class="helper-title">Kısayollar & İpuçları</div>
+        <ul class="helper-list">
+          <li><span class="key">Space</span> Başlat / Duraklat</li>
+          <li><span class="key">R</span> Zamanlayıcıyı sıfırla</li>
+          <li><span class="key">N</span> Yeni görev alanına odaklan</li>
+          <li><span class="key">Auto</span> “Otomatik başlat” kutusu açıkken oturum bittiğinde yenisi kendiliğinden
+            başlar</li>
+          <li><span class="key">Ses</span> Zil sesi gelmezse tarayıcı sekmesinde sesi açmayı deneyin</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="panel tasks-panel" aria-labelledby="tasks-heading">
+      <h2 id="tasks-heading">Görev Listesi</h2>
+      <form id="taskForm" class="task-form" aria-label="Yeni görev ekle">
+        <input id="taskInput" type="text" placeholder="Yeni görev ekle (enter ile kaydet)" aria-label="görev" required>
+        <button class="btn" type="submit">Ekle</button>
+      </form>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+
+      <div class="task-actions">
+        <button id="clearCompleted" class="btn">Tamamlananları Sil</button>
+        <button id="clearAll" class="btn">Tümünü Sil</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>Proje: Pomodoro + Görev Listesi — üzerinde çalışmak için uygundur.</div>
+    <div class="small">Yerel saklama (localStorage) kullanır — veriler tarayıcıda kalır.</div>
+    <div class="small">Author: Ceyhun Sazdır · Sürüm: 1.0.0 · 2025</div>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+
+</html>

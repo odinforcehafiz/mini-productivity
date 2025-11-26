@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pomodoro">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffb3b3"/>
+      <stop offset="45%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#d62828"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="36" r="22" fill="url(#g)" stroke="#b51c1c" stroke-width="3"/>
+  <path d="M32 14c-2.5-4-6-6.5-9.5-7.5 3.5-1 7-.2 9.5 1.2 2.5-1.4 6-2.2 9.5-1.2-3.5 1-7 3.5-9.5 7.5Z" fill="#2e7d32" stroke="#1f5f24" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M31 12c0 2.2.6 4.7 1.4 6.7" stroke="#1f5f24" stroke-width="2" stroke-linecap="round"/>
+</svg>
